@@ -49,3 +49,6 @@ permalink: /quotes/
 - I learned 30 years ago that it is foolish to scold. I have enough trouble overcoming my own limitations without fretting over the fact that God has not seen fit to distribute evenly the gift of intelligence - *John Wanamaker*
 - Icarus laughed as he fell, for he knew that falling meant that he had soared - *Fiona*
 - I shall pass this way but once; any good, therefore, that I can do or any kindness that I can show to any human being, let me do it now. Let me not defer nor neglect it, for I shall not pass this way again - *Etienne de Grellet*
+- Sometimes you have to move on without knowing why someone left - *Unknown*
+- He who conquers others is strong. He who conqueres himself is mighty - *Lao Tzu*
+- Freedom is not achieved by satisfying desire, but by eliminating it. Assure yourself of this by expending as much effort on these new ambitions as you did on those elusive goals. Work day and night to obtain a liberated frame of mind. Instead of a rich old man, cultivate the company of a philosopher. Be seen hanging around his door for a change. There's no shame in the association, and you won't go away unedified or empty-handed, provided you go with the right attitude. Try, at least - There is no shame in making an honest effort. - Epictetus
