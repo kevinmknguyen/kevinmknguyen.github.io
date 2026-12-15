@@ -56,3 +56,5 @@ permalink: /quotes/
 - What would life be without a mountain to climb? - *Yaseen Abdalla*
 - Perfect is the enemy of good - *Voltaire*
 - How you do anything in life is how you do everything. When something gets hard and you give up, you'll do that in other areas of life as well - *Jeremy Miller*
+- Judge a man not by the heights he has reached, but by the depths from which he rose - *Frederick Douglass*
+- It is easier to judge a man by his questions rather than his answers - *Pierre Marcus-Gatson*
